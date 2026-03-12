@@ -1,2 +1,2 @@
 Test_conflict file
-branch: test_conflict
+branch: test_conflict only
