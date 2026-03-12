@@ -1,0 +1,2 @@
+đây là file test_merge.txt
+thuộc branch: text_merge
