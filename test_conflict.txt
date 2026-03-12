@@ -1,2 +1,6 @@
 Test_conflict file
+<<<<<<< HEAD
 branch: test_conflict and main
+=======
+branch: test_conflict only
+>>>>>>> test_conflict
